@@ -1,0 +1,1 @@
+module github.com/xistey/dir-stats\n\ngo 1.22
